@@ -1,0 +1,607 @@
+* {
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    background-color: black
+    ;
+
+    font-family: Arial;
+
+    
+    
+
+}
+
+
+
+
+h1, h2, h3, p {
+
+    color: white;
+
+}
+
+.logo {
+
+    text-align: center;
+
+
+}
+
+.logo img {
+
+    width: 120px;
+
+    height: auto;
+
+}
+.welcome h1 {
+
+    font-size: 40px;
+
+    text-align: center;
+
+    color: red;
+
+    margin-bottom: 20px;
+    
+   text-shadow: 0px 0px 10px red;
+}
+
+.welcome p {
+
+    text-align: center;
+
+    color: blue;
+    
+ 
+}
+
+.navbar {
+
+
+    display: grid;
+
+    grid-template-columns: repeat(7, auto);
+
+    grid-template-rows: repeat(1, auto);
+
+    grid-column-gap: 10px;
+
+    grid-row-gap: 10px;
+    
+    margin: 10px;
+    
+  
+
+}
+
+
+.div1, .div2, .div3, .div4, .div5, .div6, .div7 {
+
+   
+    border: 1px solid white;
+    
+    color: blue;
+
+    text-align: center;
+    
+
+    padding: 10px;
+
+
+    font-size: 20px;
+
+}
+.welcome {
+	    text-align: center;
+
+ font-size: 18px;
+ 
+ 
+}
+.gamingpics {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, auto);
+
+    grid-template-rows: repeat(2, auto);
+
+    text-align: center;
+
+}
+
+.gamingpics img {
+
+    width: 250px;
+
+    height: 180px;
+
+    margin: 15px;
+
+}
+.locationhours {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, auto);
+
+    grid-template-rows: auto;
+
+    text-align: center;
+
+    padding: 30px;
+    
+
+}
+
+.locationhours p {
+
+  
+
+    grid-template-rows: auto;
+
+    text-align: center;
+    
+    color: blue;
+
+  
+    
+
+}
+
+
+.location {
+
+    grid-column: 1;
+
+}
+
+.openinghours {
+
+    grid-column: 2;
+
+}
+.gamingvideo {
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+.gamingVideoDescription { 
+    text-align: center;
+
+    padding: 30px;
+
+}
+.footer {
+
+    background-color: black;
+
+     color: blue;
+
+    text-align: center;
+
+    padding: 25px;
+
+    margin-top: 30px;
+
+}
+
+.footer a {
+
+ color: blue;
+    margin: 10px;
+
+}
+
+
+
+.bookingintro h1 {
+
+    color: red;
+
+    font-size: 40px;
+    
+    text-align: center;
+        
+    text-shadow: 0px 0px 10px red;
+
+}
+
+.bookingintro p {
+
+     color: blue;
+
+    font-size: 18px;
+    text-align: center;
+
+}
+.bookingintro {
+
+    text-align: center;
+
+    margin: 40px;
+
+}
+
+form {
+
+    text-align: center;
+
+    margin: 30px auto;
+
+    width: 400px;
+    
+
+}
+
+
+
+form h2 {
+
+    margin-top: 30px;
+
+}
+
+form label {
+
+    display: block;
+
+    margin: 10px;
+
+}
+
+form input,
+form select {
+
+    padding: 10px;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    margin-bottom: 15px;
+
+}
+
+form input[type="submit"] {
+
+    background-color: red;
+
+    color: white;
+
+
+}
+form {
+
+    color: white;
+
+}
+
+form input,
+form select {
+
+    color: black;
+
+    background-color: white;
+
+}	
+
+.stationsintro h1 {
+
+    color: red;
+
+    font-size: 40px;
+    
+    text-shadow: 0px 0px 10px red;
+
+}
+.stationsintro p {
+
+	 color: blue;
+
+    font-size: 18px;
+
+}
+.stationsintro {
+
+    text-align: center;
+
+    margin: 40px;
+
+}
+
+
+
+.gamestations {
+
+    text-align: center;
+
+    margin: 40px;
+
+}
+
+.gamestations h2 {
+
+    color: red;
+
+    font-size: 28px;
+
+    
+
+}
+
+.gamestations img {
+
+    width: 400px;
+
+    height: 250px;
+
+    object-fit: cover;
+
+
+}
+
+.gamestations p {
+
+    font-size: 16px;
+
+    color: blue;
+
+    margin: 15px
+
+}
+button {
+
+    display: block;
+
+    margin: 20px auto;
+
+
+}
+.rulesintro h1 {
+
+    color: red;
+
+    font-size: 40px;
+    
+        text-align: center;
+        
+        text-shadow: 0px 0px 10px red;
+
+}
+.rulesintro h2 {
+
+    color: red;
+    
+        text-align: center;
+
+}
+.rules p {
+
+	  color: blue;
+	
+    font-size: 18px;
+    
+    text-align: center;
+
+}
+.rules {
+
+    text-align: center;
+
+    }
+    .rules li {
+
+    color: blue;
+
+ 
+
+    font-size: 16px;
+
+}
+.rules img {
+
+    width: 300px;
+
+    height: 200px;
+    
+    margin: 20px;
+
+    object-fit: cover;
+
+}
+.rulesintro {
+
+    text-align: center;
+    
+
+    }
+    
+    .rulesintro p {
+
+    text-align: center;
+    
+     color: blue;
+
+    }
+    
+    .contactus {
+
+    text-align: center;
+
+}
+
+.contactus h1 {
+
+    color: red;
+
+    
+    text-shadow: 0px 0px 10px red;
+
+}
+
+.contactus p {
+
+
+    color: blue;
+
+    font-size: 17px;
+
+}
+
+.contactinfo {
+
+    text-align: center;
+
+
+}
+
+.contactinfo h2 {
+
+    color: red;
+
+}
+
+.contactinfo p {
+
+  color: blue;
+
+    font-size: 17px;
+
+}
+
+.contactform {
+
+    text-align: center;
+
+}
+
+.contactform h2 {
+
+    color: red;
+
+}
+
+
+
+
+.accessibility h1 {
+
+
+    text-align: center;
+
+    color: red;
+   
+    text-shadow: 0px 0px 10px red;
+}
+    
+    .accessibility p {
+
+
+    text-align: center;
+
+    color: blue;
+   
+   
+}
+
+
+	
+    .accessibilityFeatures ul {
+
+
+    text-align: center;
+
+ color: blue;
+   
+   
+}
+
+    .accessibilityFeatures h2 {
+
+
+    text-align: center;
+
+    color: red
+    ;
+   
+   margin: 40px
+}
+
+  .accessibilityend h2 {
+
+
+    text-align: center;
+
+    color: red;
+   
+   
+}
+
+ .accessibilityend p {
+
+
+    text-align: center;
+
+    color: white;
+   
+   
+}
+
+ .galleryintro h1 {
+
+
+    text-align: center;
+
+    color: red;
+    
+    text-shadow: 0px 0px 10px red;
+   
+   
+}
+
+ .galleryintro p {
+
+
+    text-align: center;
+
+    color: blue;
+   
+   
+}
+
+.galleryimages {
+
+    text-align: center;
+
+    margin: 30px;
+
+}
+
+.galleryimages img {
+
+    width: 350px;
+
+    height: 230px;
+
+    margin: 15px;
+
+}
+
+
+
+
+
+
+
+
+    
+

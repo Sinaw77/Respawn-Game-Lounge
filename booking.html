@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Booking - Gaming World</title>
+
+    <link rel="stylesheet" href="RGL.css">
+
+</head>
+
+
+<body>
+<div class="navbar">
+
+    <div class="div1"><a href="access.html">Accessibility</a></div>
+
+    <div class="div2"><a href="booking.html">Booking</a></div>
+
+    <div class="div3"><a href="index.html">Home Page</a></div>
+
+    <div class="div4"><a href="gamingstations.html">Game Stations</a></div>
+
+    <div class="div5"><a href="gallery.html">Gallery</a></div>
+
+    <div class="div6"><a href="houserules.html">House Rules</a></div>
+
+    <div class="div7"><a href="contact.html">Contact</a></div>
+
+</div>
+
+<div class="logo">
+
+    <img src="RGLlogo.jpg" alt="Respawn Game Lounge Logo">
+
+</div>
+
+
+<div class="bookingintro">
+
+    <h1>Book Your Gaming Session NOW!</h1>
+
+    <p>
+
+    So are you finally eady to play? Book your gaming session at RGL	.
+
+    Choose your preferred gaming station, tell us how many of your mates are gonna pull up with you, pick a date and time that suits you and just leave the rest to us. 
+
+    We look forward to seeing you!
+
+    </p>
+
+</div>
+<div class="gamingpics">
+
+    <img src="bookingpic3.jpg">
+
+    <img src="bookingpic1.jpg">
+    <img src="bookingpic2.jpg">
+    <img src="bookingpic4.jpg">
+    </div>
+    
+    
+<form onsubmit="confirmBooking(event)">
+
+<h2> Just enter your Name, Email, date and what about the number of players and the gaming station<h2>
+    <input type="text" placeholder="enter your Name" required>
+
+    <input type="email" placeholder="enter your Email" required>
+
+    <input type="date" required>
+
+    <input type="time" required>
+    
+    <select required>
+
+    <option value="">Choose number of players</option>
+
+    <option value="1">1 Player</option>
+
+    <option value="2">2 Players</option>
+
+    <option value="3">3 Players</option>
+
+    <option value="4">4 Players</option>
+    
+    </select>
+    
+    <select required>
+    <option value="">Choose a gaming station</option>
+    
+    <option value="Standard PC">Standard Gaming PC</option>
+    
+    <option value="Premium PC">Premium Gaming PC</option>
+    
+    <option value="PS5">PS5</option>
+    
+    <option value="Xbox">Xbox Series X</option>
+    
+    <option value="VR">Virtual Reality</option>
+    
+    <option value="Racing Simulator">Racing Simulator</option>
+    
+</select>
+    
+    
+
+</select>
+    
+    
+
+    <button type="submit">Confirm Booking</button>
+
+</form>
+<script> 
+function confirmBooking() {
+    alert("Booking Confirmed! Thank you for choosing Respawn Gaming Lounge.");
+}
+</script>
+
+</body>
+
+</html>
